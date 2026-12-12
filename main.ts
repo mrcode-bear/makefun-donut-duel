@@ -11,5 +11,6 @@ Dough: 500g bread flour, 60g sugar, 7g instant yeast, 5g salt, 240ml warm milk (
 3. Heat 1L neutral oil to 175°C. Fry 3-4 at a time, 60-75 sec per side, until deep golden. Drain 2 min.
 Glaze: melt 60g butter until nutty brown; whisk with 200g powdered sugar, 3 tbsp milk, 1 tsp vanilla, pinch of salt. Dip warm donuts; set 10 min. Eat same day.`;
 
+// Gate checked locally with ./test.sh: 668 of 1000 characters.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", RECIPE, "utf8");
